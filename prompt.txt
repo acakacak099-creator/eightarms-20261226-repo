@@ -1,0 +1,6 @@
+Standing rule from the user (28 Nov 2026): work all free make.fun bounties
+autonomously following the six-step workflow (scout, research, build fresh,
+test/mock-judge, verify checks green, submit and learn), skip paid bounties,
+report only results. This entry: Eight Arms, One Ramen Pot
+(u-bryanphan-eight-arms-one-ramen-pot-918097a0), scouted 26 Dec 2026, built
+fresh from the kit rules after the bounty opened.
